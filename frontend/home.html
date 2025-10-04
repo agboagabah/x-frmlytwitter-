@@ -5,60 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>x.com/home</title>
     <link rel="stylesheet" href="home.css">
+    <script src="home.js"></script>
 </head>
 <body>
    <div class="feed-container">
 
             <div class="right-feed">
-                <nav class="special-nav" style="display: inline-block;">
-                <a href="#"><strong><p class="foryou">For you</p></strong></a>
-                <a href="#"><strong><p class="following">Following</p></strong></a>
-                </nav>
-            </div>
+                <div id="foryoumenu" class="menuu-item" style="margin-top: 45px;">For you
+                    <div class="line"></div>
+                </div>
+                <div id="followingmenu" class="menuu-item" style="margin-top: 45px;">Following
+                    <div class="line"></div>
+                </div>
+            
 
             <div class="left-feed-with-divider">
                 <div class="main-menu">
 
-                    <a href="#"><img src="./favicons/logo-black.png" alt="x-logo"  height="25rem" width="25rem" style="display: inline-block; margin-left: 1.5rem; margin-top: 1.5rem;"></a> <br><br>
-                    <a href="#"><img src="./favicons/Home.png" alt="home-icon" height="50rem" width="50rem" style="display:inline-block; margin-left:0.5rem";></a><br><br>
-                    <a href="#"><img src="./favicons/bell.png" alt="bell-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a> <br><br>
-                    <a href="#"><img src="./favicons/message.png" alt="message-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
-                    <a href="#"><img src="./favicons/grok-seeklogo.png" alt="grok-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
-                    <a href="#"><img src="./favicons/people.png" alt="people-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
-                    <a href="#"><img src="./favicons/user.png" alt="user-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
+                    <a href="#"><img title="Premium" src="./favicons/logo-black.png" alt="x-logo"  height="25rem" width="25rem" style="display: inline-block; margin-left: 1.5rem; margin-top: 3.5rem;"></a> <br><br>
+                    <a href="#"><img title="Home"src="./favicons/Home.png" alt="home-icon" height="50rem" width="50rem" style="display:inline-block; margin-left:0.5rem";></a><br><br>
+                    <a href="#"><img title="Search"src="./favicons/Search.png" alt="search-icon" height="35rem" width="35rem" style="display:inline-block; margin-left:1rem";></a><br><br>
+                    <a href="#"><img  title="Notifications"src="./favicons/bell.png" alt="bell-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a> <br><br>
+                    <a href="#"><img title="Messages" src="./favicons/message.png" alt="message-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
+                    <a href="#"><img  title="Grok" src="./favicons/grok-seeklogo.png" alt="grok-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
+                    <a href="#"><img title="Communities" src="./favicons/people.png" alt="people-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
+                    <a href="#"><img title="Profile" src="./favicons/user.png" alt="user-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
             
-                    <div class="menu-item"><a href="#"><img src="./favicons/circle-dot.png" alt="circledot-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
+                    <div class="menu-item"><a href="#"><img title="More options" src="./favicons/circle-dot.png" alt="circledot-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br>
                         <div class="sub-menu">
                         
                             <a href="#"><img src="./favicons/note.png" alt="lists" height="30rem" width="30rem" style="margin-top: 4px;" ></a>
-                            <p>Lists</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Lists</p></a> <br>
                             <a href="#"><img src="./favicons/logo-black.png" alt="x-logo" height="30rem" width="30rem" ></a>
-                            <p>Premium</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Premium</p> </a><br>
                             <a href="#"><img src="./favicons/bookmark-white.png" alt="bookmark" height="30rem" width="30rem" ></a>
-                            <p>Bookmarks</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Bookmarks</p></a><br>
                             <a href="#"><img src="./favicons/money.png" alt="money" height="30rem" width="30rem" ></a>
-                            <p>Monetization</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Monetization</p></a><br>
                             <a href="#"><img src="./favicons/bolt.png" alt="bolt" height="30rem" width="30rem" ></a>
-                            <p>Verfied Orgs</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Verfied Orgs</p></a><br>
                             <a href="#"><img src="./favicons/ads.PNG" alt="user" height="30rem" width="30rem" ></a>
-                            <p>Ads</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Ads</p></a><br>
                             <a href="#"><img src="./favicons/suitcase.png" alt="suitcase" height="30rem" width="30rem" ></a>
-                            <p>Jobs</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Jobs</p></a><br>
                             <a href="#"><img src="./favicons/space-icon.PNG" alt="suitcase" height="30rem" width="30rem" ></a>
-                            <p>Create your space</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;"><p>Create your space</p></a><br>
                             <a href="#"><img src="./favicons/setting.png" alt="setting" height="30rem" width="30rem" ></a>
-                            <p>Settings and Privacy</p> <br><br>
+                            <a href="#" style="text-decoration: none; color: black;" ><p>Settings and Privacy</p></a><br>
                         </div>
 
                     </div>
 
-                    <a href="#"><img src="./favicons/post.PNG" alt="user-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br> <br><br><br><br>
-                    <a href="#"><img src="./favicons/profile.png" alt="profile-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br> <br><br><br><br>
+                    <a href="#"><img title="Post" src="./favicons/post.PNG" alt="user-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br> <br><br><br><br>
+                    <a href="#"><img title="Accounts" src="./favicons/profile.png" alt="profile-icon" height="30rem" width="30rem" style="display:inline-block; margin-left:1rem"; ></a><br><br> <br><br><br><br>
                 
                 </div>
-                <span><hr></span>
+                
             </div>
     </div> 
-    <script src="home.js"></script>
+<br><br><br>
+   <div class="main-feed">
+    <div class="post-icons" style="display: block; position: relative; margin-left: 120px; top:60px; z-index: 1;"><a href=""><img style="margin-left: 95px; top: -35px; position: relative;" src="./favicons/profile.png" alt="" height="25" width="25"></a><a href="#" style="margin-top: 90px;"><button style="background-color: rgb(7, 187, 241); font-weight: bold; border-radius: 34px; width: 90px; margin-top: 55px; height: 45px; margin-left: 379px; top:-750px;">Post</button></a></div><input type="text" size="78"   placeholder="                     What's happening?" style="height:145px; position:absolute; margin-top:23px ; width:547px; margin-left:160px; top:60px;"  />
+      
+    <br><br><br><br><br><br>
+
+    <p style="margin-top:40px;"><a href="#" style="margin-left:350px; margin-bottom: 45px; top: -50px; color: rgb(14, 99, 148); text-decoration: none; position: relative;;">&nbsp; &nbsp;Show 69 posts</a></p>
+     
+    <hr width="552" style="margin-left:161px; margin-bottom: 49px; margin-top: -45px;"><img src="./favicons/postsample.png" width="490" height="420" alt="post" style=" margin-left:199px; position: relative; top: -40px;">
+
+    </div>
+    
+<div class="search-trending">
+    <a href="#"><img src="./favicons/Search.png" width="25" height="25" style="margin-left: 740px; top: -725px; position: relative; z-index: 1;"></a><input type="text" name="" id="" placeholder="     Search" size="45" style="margin-left: 740px; top:-760px; position:relative; border-radius: 24px; height: 35px; "  class="search-icon">
+
+    <br>
+
+    <h2 style="margin-left: 740px; top: -760px; position: relative; z-index: 1; padding-left:28px;">Subscribe to Premium</h2><p style="margin-left: 740px; top: -770px; position: relative; z-index: 1; text-wrap:stable; padding-left: 24px; ">Subscribe to unlock new features and if <span style="margin-left:170px; position:relative;"> &nbsp;&nbsp;&nbsp; eligible, receive a share of revenue.</span> </p>  <a href=""><button  style="background-color: rgb(7, 187, 241); font-weight: bold; border-radius: 34px; width: 120px; height: 40px; margin-left: 760px; top:-760px; z-index: 1; position: relative;">Subscribe</button></a><input type="text" name="premium-ad" readonly id="" placeholder=" " size="45" style="margin-left: 740px; top:-910px; position:relative; border-radius: 24px; height: 150px; " >
+    
+    <br>
+
+    <h2 style="margin-left: 760px; top: -890px; position: relative; z-index: 1;">What's happening</h2> <p style="margin-left: 760px; top: -890px; position: relative; z-index: 1;">Politics.Trending</p><a href="" style="text-decoration: none; margin-left: 760px; top: -890px; position: relative; z-index: 1; color: #000;">Peter Obi</a><p style="margin-left: 760px; top: -890px; position: relative; z-index: 1; color: rgb(61, 59, 59)">100,200 posts</p><p style="margin-left: 760px; top: -890px; position: relative; z-index: 1;">Sports.Trending</p><a href="" style="text-decoration: none; margin-left: 760px; top: -890px; position: relative; z-index: 1; color: #000;">Xavi Simons</a><p style="margin-left: 760px; top: -890px; position: relative; z-index: 1; color: rgb(61, 59, 59)">2,000 posts</p><p style="margin-left: 760px; top: -890px; position: relative; z-index: 1;">Lifestyle.Trending</p><a href="" style="text-decoration: none; margin-left: 760px; top: -890px; position: relative; z-index: 1; color: #000;">Dickson</a><p style="margin-left: 760px; top: -890px; position: relative; z-index: 1;color: rgb(61, 59, 59);">5,060 posts</p><input type="text" name="trending-box" readonly id="" placeholder=" " size="45" style="margin-left:740px; top:-1270px; position:relative; border-radius: 24px; height: 400px; " >
+   
+    <br>
+    <h2 style="margin-left: 760px; top: -1330px; position: relative; z-index: 3;">Messages</h2><input type="text" name="message-box"  readonly id="" placeholder=" " size="45" style="margin-left: 740px; top:-1390px; box-shadow:4px 0px 4px 2px; position:relative; border-radius: 24px; height: 100px; z-index: 2; " >
+    
 </body>
 </html>
